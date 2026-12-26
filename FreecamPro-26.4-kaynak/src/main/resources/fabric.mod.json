@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "freecampro",
+  "version": "1.0.0",
+  "name": "Freecam Pro",
+  "description": "Smooth freecam with zoom, orbit and cinematic paths.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.freecampro.Freecam"] },
+  "mixins": ["freecampro.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}

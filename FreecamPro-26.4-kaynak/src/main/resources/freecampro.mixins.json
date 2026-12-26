@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.freecampro.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CameraMixin", "FovMixin", "EntityMixin", "InputMixin", "MinecraftMixin", "MouseMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

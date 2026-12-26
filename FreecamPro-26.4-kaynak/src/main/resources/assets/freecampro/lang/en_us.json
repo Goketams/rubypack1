@@ -1,0 +1,10 @@
+{
+  "key.freecampro.toggle": "Toggle freecam",
+  "key.freecampro.zoom": "Zoom (hold)",
+  "key.freecampro.smooth": "Smooth movement",
+  "key.freecampro.orbit": "Orbit mode",
+  "key.freecampro.add": "Add path point",
+  "key.freecampro.play": "Play/stop path",
+  "key.freecampro.clear": "Clear path",
+  "key.category.freecampro.main": "Freecam Pro"
+}
